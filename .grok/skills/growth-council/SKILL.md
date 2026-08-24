@@ -29,12 +29,15 @@ argument-hint: "<今回の論点（任意。例: 課金率が低い / 新規が�
 
 ### Step 1. 前回の宿題を確認する
 
-`docs/experiments.md` を読み、`Status: Running` の Experiment があるか確認する。
+`docs/experiments.md` を読み、`Status: Planned` **または** `Status: Running` の Experiment を全て抽出する。
+見出しに「テンプレート」を含む項目は除外する。
 
-- ある場合 → その Experiment の判定日を確認する
-  - 判定日を過ぎている → 「先に `/growth-review` で結果を記録してください」と伝えて終了する
-  - まだ判定日前 → 「EXP-00n が実行中です（判定日 MM/DD）。今回の会議はこれと並行して実行できる施策のみを扱います」と明示し、Step 2 へ
-- ない場合 → Step 2 へ
+- **判定日を過ぎているものが1件でもある** → 「先に `/growth-review` で結果を記録してください」と伝えて**終了する**
+- **判定日前のものだけがある** → 「EXP-00n が進行中です（判定日 MM/DD）。今回の会議はこれと並行して実行できる施策のみを扱います」と明示し、Step 2 へ
+- **1件もない** → Step 2 へ
+
+`Planned` を抽出対象に含めるのが要点である。Chair が登録した直後の Experiment は `Planned` であり、
+ここを `Running` だけで見ると、判定を一度も経ないまま会議を何度でも開けてしまう。
 
 前回の Action Plan（`docs/council/` の最新ファイル）の Next Review 項目も確認し、
 今回の会議の冒頭でユーザーに提示する。

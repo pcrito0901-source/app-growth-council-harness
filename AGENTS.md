@@ -92,6 +92,23 @@ Grok Build のサブエージェントはネスト深度1。サブエージェ�
 | `docs/backlog.md` | 今は着手しない施策と解禁条件 | Chair |
 | `docs/council/YYYY-MM-DD.md` | 各回の会議録 | Chair |
 
+## Experiment の状態遷移
+
+`docs/experiments.md` の `Status` は以下の6語のみを使う。他の語を使ってはならない。
+
+`Planned` / `Running` / `Success` / `Failed` / `Inconclusive` / `Not Executed`
+
+遷移は以下の3つだけ。**主体と契機を越えて Status を書き換えてはならない。**
+
+| 遷移 | 主体 | 契機 |
+|---|---|---|
+| （新規）→ `Planned` | Chair | 会議で施策を採用したとき |
+| `Planned` → `Running` | `/growth-review` | 判定日前の実験について「着手した」と回答があったとき |
+| `Planned` / `Running` → `Success` / `Failed` / `Inconclusive` / `Not Executed` | `/growth-review` | 判定日到達後の聞き取りで判定したとき |
+
+**Chair が書ける Status は `Planned` のみ。** `Running` への書き換えは `/growth-review` が行う。
+着手したかどうかを知っているのは、ユーザーに聞き取る `/growth-review` だけだからである。
+
 ## 出力品質の下限
 
 以下のような抽象論を出力してはならない。これらは Critic が無条件で REJECT する。

@@ -138,9 +138,13 @@ Action Plan 全文をそのまま保存する。
 ### 2. `docs/experiments.md`
 採用した施策を Experiment として追記する。ID は連番（EXP-001, EXP-002...）。
 
+**あなたが書ける Status は `Planned` のみ。** `Running` への書き換えは `/growth-review` が行う。
+`AGENTS.md` の状態遷移表にある6語以外を書いてはならない。
+表にない語を書いた時点で、その Experiment は `/growth-review` の抽出対象から永久に外れる。
+
 ```markdown
 ## EXP-00n: <施策名>
-- Status: Planned / Running / Completed
+- Status: Planned
 - 開始日: YYYY-MM-DD
 - Problem: 
 - Target: 
