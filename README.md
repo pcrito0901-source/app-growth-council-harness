@@ -74,7 +74,10 @@ cp -r app-growth-council-harness/.grok app-growth-council-harness/docs app-growt
 grok inspect
 ```
 
-`.grok/agents/` の6体と `.grok/skills/` の3スキル、`AGENTS.md` が出れば導入完了。
+`.grok/skills/` の3スキルと `AGENTS.md` が出れば導入完了。
+
+`grok inspect` が列挙するのは rules / skills / plugins / hooks / MCP servers で、
+エージェントは含まれない。6体を確認したい場合は `/agents` モーダルを開く。
 
 ### Claude Code
 
