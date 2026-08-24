@@ -95,6 +95,14 @@ cp -r app-growth-council-harness/.grok/agents app-growth-council-harness/.grok/s
 cp app-growth-council-harness/AGENTS.md /path/to/your-app/CLAUDE.md
 ```
 
+```bash
+cp -r app-growth-council-harness/docs /path/to/your-app/
+```
+
+`docs/` のコピーを省略しないこと。`/growth-council` は `docs/constraints.md` が無いと
+会議を開始しない。また `docs/experiments.md` の Status 語彙表が失われると、
+Chair が状態遷移表にない語を書いても検出できなくなる。
+
 エージェント定義の frontmatter は `name` / `description` / `model: inherit` のみを使っており、
 Grok Build と Claude Code の両方で動く。
 
