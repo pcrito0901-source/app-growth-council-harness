@@ -93,7 +93,8 @@ docs/ 配下を読み、あなたの責務範囲の分析を行ってくださ�
 
 ```
 以下は4体の分析エージェントの出力です。
-AGENTS.md の8ゲートで全提案を検証し、PASS / REVISE / REJECT を判定してください。
+AGENTS.md および critic のエージェント定義に従い、8ゲートで全提案を検証し、
+PASS / REVISE / REJECT を判定してください。
 
 --- Market Researcher ---
 <全文>
