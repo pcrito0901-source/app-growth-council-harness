@@ -58,7 +58,7 @@ Chair が必ず出力するもの：
 自分のアプリのリポジトリに、このリポジトリの `.grok/`、`AGENTS.md`、`docs/` をコピーする。
 
 ```bash
-git clone https://github.com/YOUR_NAME/app-growth-council-harness.git
+git clone https://github.com/pcrito0901-source/app-growth-council-harness.git
 ```
 
 ```bash
