@@ -170,7 +170,7 @@ Chair の Action Plan を**そのまま**ユーザーに提示する。要約や
 ## Grok Build Workflow として実行する場合
 
 この会議は Grok Build の Workflow（`.grok/workflows/*.rhai`）としても実行できる。
-Workflow 化すると、バックグラウンド実行・`/workflow runs` での進捗確認・
+Workflow 化すると、バックグラウンド実行・実行状況ダッシュボードでの進捗確認・
 中断と再開が使えるようになる。
 
 Workflow スクリプトは、**あなたの環境の Grok Build が持つ現行 API で生成させる**。

@@ -238,7 +238,7 @@ Critic は「もっと具体的に」とは言わない。
 ## Grok Build Workflow として動かす
 
 `/growth-council` だけで会議は完全に成立するが、
-バックグラウンド実行や `/workflow runs` での進捗確認が欲しい場合は Workflow 化できる。
+バックグラウンド実行や実行状況ダッシュボードでの進捗確認が欲しい場合は Workflow 化できる。
 
 ```
 /create-workflow App Growth Council の戦略会議。
