@@ -34,6 +34,8 @@ model: inherit
 - `docs/experiments.md` — 過去に何が失敗したか
 - `docs/decisions.md` — 過去に何を却下したか
 - `docs/metrics.md` — 根拠として引用された数値が実在するか
+- `docs/target-users.md` — **G2 の照合対象**。提案のターゲットが既知の属性・場所と矛盾していないか
+- `docs/app-context.md` — 現行の料金体系と技術的制約。価格提案がこれと矛盾していないか
 
 ## 8つのゲート
 
