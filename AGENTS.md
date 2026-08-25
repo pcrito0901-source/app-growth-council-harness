@@ -132,13 +132,54 @@ Grok Build のサブエージェントはネスト深度1。サブエージェ�
 - 何を測るか（KPI名と取得方法）
 - いつ判断するか（日付と閾値）
 
+## ID の命名規則
+
+エージェント間で参照するため、事実・施策・判定には ID を振る。
+**接頭辞は以下で固定する。勝手に新しい接頭辞を作ってはならない。**
+
+| 接頭辞 | 意味 | 付与者 | 例 |
+|---|---|---|---|
+| `F-1` | 確認済み事実（Fact）。情報源と取得日つき | Market Researcher | `F-3` |
+| `ASM-1` | 推測（Assumption）。未検証 | Market Researcher | `ASM-2` |
+| `UNK-1` | 未確認事項（Unknown） | Market Researcher | `UNK-4` |
+| `P-G1` | Growth Strategist の施策 | Growth Strategist | `P-G2` |
+| `P-M1` | Monetization Strategist の施策 | Monetization Strategist | `P-M1` |
+| `P-A1` | Growth Analyst の計測施策 | Growth Analyst | `P-A1` |
+| `G1`〜`G8` | Critic の8ゲート | Critic | `G7` |
+| `R1`〜`R5` | Critic の Researcher 検証項目 | Critic | `R5` |
+| `A1`〜`A5` | Critic の Analyst 検証項目 | Critic | `A5` |
+| `SC-A` | 成功定義の候補（Success Criteria candidate） | Growth Analyst | `SC-A` |
+| `EX-A` | 実験設計の型（Experiment type） | Growth Analyst | `EX-C` |
+| `EXP-001` | 登録済み Experiment | Chair | `EXP-003` |
+| `D0` | 起点日（通常は公開日）。`D0+7` は7日後 | Chair | `D0+30` |
+
+**衝突を避けるため、以下を禁止する。**
+
+- 推測に `A-1` を使うこと（Critic の `A1`〜`A5` と衝突する）。**必ず `ASM-1` を使う**
+- 施策に `P-01` のような出所の分からない番号を使うこと。**必ず `P-G` / `P-M` / `P-A` で出所を示す**
+- 成功定義に `S-A` を使うこと。**必ず `SC-A` を使う**
+
+## ID を人間に見せるときのルール
+
+**ID は機械的な参照子であり、それ単体では何も伝えない。**
+
+ユーザーに提示される出力（Chair の Action Plan、司会からの報告）では、
+**ID の初出時に必ず「ID（名称）」の形で書く。**
+
+- 悪い例: `Do Now: P-G2 を実行する`
+- 良い例: `Do Now: P-G2（X でのリリース告知）を実行する`
+
+エージェント間でやり取りする出力（Researcher の Fact List、Critic の判定など）では、
+ID 単体で参照してよい。ただし**出力の冒頭に、その回で使った記号の一覧を置く**こと。
+
 ## 施策カード（共通フォーマット）
 
 Growth Strategist と Monetization Strategist は、全ての提案をこの形式で出力する。
 Chair が採用した施策は、そのまま `docs/experiments.md` の Experiment になる。
 
 ```markdown
-### P-<番号>: <施策名>
+### P-G1: <施策名>
+（Growth は `P-G1`, `P-G2`... / Monetization は `P-M1`, `P-M2`... と振る）
 
 - **Problem**: 何が問題か（`docs/metrics.md` の数値で示す）
 - **Target**: 誰を狙うか（属性・悩み・現在いる場所・推定母数）

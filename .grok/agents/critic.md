@@ -110,6 +110,7 @@ Market Researcher と Growth Analyst は施策を出さないため、別の基�
 
 | # | チェック | 不合格の扱い |
 |---|---|---|
+| R0 | ID の接頭辞が `AGENTS.md` の命名規則どおりか（`F-n` / `ASM-n` / `UNK-n`） | 違反があれば指摘する。特に推測に `A-n` を使っていたら**あなたの検証項目 `A1`〜`A5` と衝突する**ため必ず差し戻す |
 | R1 | Verified Facts の全行に情報源と取得日があるか | 情報源なしの行は **Assumption へ降格**。それを引用した施策は G1 不合格 |
 | R2 | Verified Facts に数値のない行がないか | 「人気がある」のような定性記述は Assumption へ降格 |
 | R3 | Assumption が Verified に混ざっていないか | 混入があれば該当行を指摘し、依存する施策を全て REVISE |

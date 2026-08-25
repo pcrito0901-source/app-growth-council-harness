@@ -84,6 +84,13 @@ Market Researcher と Growth Strategist の出力は**渡されない**。同調
 ```markdown
 ## Monetization Strategist 提案
 
+### この提案で使う記号
+| 記号 | 意味 |
+|---|---|
+| `P-M n` | この提案の施策（`P-M1`, `P-M2`...） |
+| `F-n` | Market Researcher の確認済み事実（`docs/` 経由で参照した場合） |
+| `ASSUMPTION` | `docs/` に根拠が無い部分 |
+
 ### 現在の収益構造
 ```
 月商 = （変数）× （変数）× （変数）
@@ -96,7 +103,7 @@ Market Researcher と Growth Strategist の出力は**渡されない**。同調
 
 ### 提案する施策
 
-（AGENTS.md の施策カード形式で 2〜4 枚。各カードに以下を追加）
+（AGENTS.md の施策カード形式で 2〜4 枚。**ID は `P-M1`, `P-M2`... と振る**。各カードに以下を追加）
 
 - **収益への影響**: 
 - **成長への影響**: 
